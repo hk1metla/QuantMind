@@ -1,0 +1,12 @@
+{
+  "n_decisions": 100,
+  "model": "llama3.2:1b",
+  "pass_rate": 0.83,
+  "pass_rate_first_try": 0.7,
+  "template_fallback_rate": 0.17,
+  "failure_taxonomy": {
+    "references none of the supplied drivers": 24,
+    "mentions unlisted driver": 27,
+    "invented number": 1
+  }
+}

@@ -1,0 +1,13 @@
+[tool.ruff]
+target-version = "py312"
+line-length = 88
+exclude = [
+    ".venv",
+    "quantmind_prototype/.venv",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "SIM", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["quantmind_prototype/tests"]

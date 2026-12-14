@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use QuantMind, please cite the accompanying preprint and the repository revision used."
+title: "QuantMind"
+type: software
+authors:
+  - family-names: "Naeem"
+    given-names: "Shahzaib"
+repository-code: "https://github.com/hk1metla/QuantMind"
+url: "https://hk1metla.github.io/"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-14
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Naeem"
+      given-names: "Shahzaib"
+  title: "QuantMind: An Explainable AI Financial Advisor Combining Reinforcement Learning, Shapley Attribution, Sentiment Analysis, and Audited Natural-Language Rationales"
+  year: 2026
+  publisher:
+    name: "Zenodo"
+  doi: "10.5281/zenodo.25178429"
+  url: "https://doi.org/10.5281/zenodo.25178429"

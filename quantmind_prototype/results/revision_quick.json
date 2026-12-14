@@ -1,0 +1,22 @@
+{
+  "cap_check": {
+    "max_weight_per_asset": {
+      "AAPL": 0.4000000059604645,
+      "JNJ": 0.4000000059604645,
+      "JPM": 0.4000000059604645,
+      "MSFT": 0.4000000059604645,
+      "XOM": 0.4000000059604645
+    },
+    "cap": 0.4,
+    "violations": 0
+  },
+  "shapley_validation": {
+    "n_features": 8,
+    "n_perm": 2000,
+    "max_abs_error_vs_closed_form": 0.010822806517965244,
+    "efficiency_lhs_sum_phi": 1.8998885013421551,
+    "efficiency_rhs_fx_minus_base": 1.8904559245602877,
+    "efficiency_gap": 0.009432576781867485
+  },
+  "_note": "energy_analysis removed: its xom_mean_weight_2022_spike (0.311, a sub-period mean) duplicated and disagreed with the canonical full-2022 mean in allocation_summary.json (0.326), which the report cites. cap_check and shapley_validation here are independent spot-checks, superseded by the property test suite and Table 16, and are kept only as an early validation record."
+}

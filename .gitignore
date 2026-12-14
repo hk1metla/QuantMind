@@ -1,0 +1,39 @@
+# ---- Python / virtualenv (NEVER commit — hundreds of MB) ----
+quantmind_prototype/.venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.env
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# ---- Report (kept local only, not published to GitHub) ----
+report/
+
+# NOTE: the following ARE intentionally committed so the repo is self-contained:
+#   frontend/data.js                 (dashboard needs it to open standalone)
+#   frontend/vendor/chart.umd.min.js (offline charting)
+#   quantmind_prototype/data/prices.csv  (cached data, reproducibility)
+#   quantmind_prototype/models/*.zip (trained model, small)
+#   quantmind_prototype/results/*    (figures used by the report/demo)
+
+# ---- Logs ----
+*.log
+
+# ---- Study responses are not published (pseudonymised, deleted after marking) ----
+quantmind_prototype/study/responses.csv
+quantmind_prototype/study/responses_main.csv
+quantmind_prototype/study/responses_b.csv
+quantmind_prototype/study/persona_survey_responses.csv
+quantmind_prototype/study/raw/
+quantmind_prototype/results/user_study_pilot_responses.csv
